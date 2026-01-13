@@ -3,6 +3,7 @@
 A YOLOv11m model compiled for DEEPX M1 NPU for real-time ball detection in billiards/pool applications.
 
 ![Detection Result](images/result_v2_rgb.jpg)
+![WhatsApp Image 2026-01-01 at 16 57 49](https://github.com/user-attachments/assets/0fa14209-ef77-4727-a5ca-030cc640ea56)
 
 ## Overview
 
