@@ -173,11 +173,34 @@ The inference pipeline uses letterbox preprocessing to maintain aspect ratio:
 
 ## Performance
 
+### Detection Accuracy
 | Metric | Value |
 |--------|-------|
 | Detection Confidence | 0.80 - 0.93 |
 | Classes Detected | 6/6 |
 | Input Resolution | 640x640 |
+
+### FPS Benchmark (DEEPX M1 NPU)
+
+Tested on 69 images × 3 iterations = 207 total inferences:
+
+| Metric | Value |
+|--------|-------|
+| **End-to-end FPS** | **18.4 FPS** |
+| **Inference-only FPS** | **19.6 FPS** |
+
+#### Timing Breakdown (Average)
+| Stage | Time |
+|-------|------|
+| Preprocess (letterbox + BGR→RGB) | 3.32 ms |
+| **NPU Inference** | **50.92 ms** |
+| Postprocess | 0.15 ms |
+| **Total** | **54.39 ms** |
+
+Run the benchmark yourself:
+```bash
+python scripts/benchmark_fps.py
+```
 
 ## References
 
