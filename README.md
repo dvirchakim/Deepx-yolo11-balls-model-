@@ -43,7 +43,9 @@ This repository contains everything needed to compile, deploy, and run a YOLO11 
 │   ├── frame_000185.jpg        # Sample test image
 │   └── result_v2_rgb.jpg       # Detection result
 ├── models/
-│   └── (place your .onnx and .dxnn files here)
+│   ├── kbest.pt
+│   ├── kbest_opset21.onnx
+│   └── kbest_opset21_v2.dxnn
 └── docs/
     ├── COMPILATION.md          # Compilation guide
     └── DEPLOYMENT.md           # Deployment guide

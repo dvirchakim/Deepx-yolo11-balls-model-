@@ -14,10 +14,6 @@ venv/
 *.swp
 *.swo
 
-# Models (large files - use Git LFS or download separately)
-*.onnx
-*.dxnn
-
 # OS
 .DS_Store
 Thumbs.db
